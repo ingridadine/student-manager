@@ -1,0 +1,14 @@
+services:
+  db:
+    image: 'postgres:latest'
+    container_name: studentmanager_db
+    environment:
+      - POSTGRES_USER=studentmanager
+      - POSTGRES_PASSWORD=studentmanager
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgres/data
+
+volumes:
+  pgdata:
